@@ -5,11 +5,11 @@
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 
 
-
-## 📋 Integrante
+## 🙍🏻‍♂️ Integrante
 
 **Jefferson Rosas Chambilla**
 
+---
 
 **TestRail Manager** es una herramienta completa y fácil de usar para gestionar pruebas en TestRail mediante su API. Permite automatizar la creación de casos de prueba, ejecutar test runs, reportar resultados y generar métricas de manera programática.
 
